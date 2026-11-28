@@ -151,10 +151,10 @@ body {
         radial-gradient(rgb(255 255 255 / 0.04), rgb(255 255 255 / 0.02) 2px, transparent 3px);
     background-size:
         auto,
-        60vw 60vh,
-        50vw 50vh,
-        40vw 40vh,
-        30vw 30vh;
+        60vw 65vh,
+        50vw 55vh,
+        45vw 45vh,
+        25vw 25vh;
     background-position:
         0 0,
         0 0,
