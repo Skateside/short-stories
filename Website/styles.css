@@ -1,0 +1,316 @@
+:root {
+    /* Sizing */
+    --ratio: 1.5;
+    --s-4: calc(var(--s0) * pow(var(--ratio), -4));
+    --s-3: calc(var(--s0) * pow(var(--ratio), -3));
+    --s-2: calc(var(--s0) * pow(var(--ratio), -2));
+    --s-1: calc(var(--s0) * pow(var(--ratio), -1));
+    --s0: 1rem;
+    --s1: calc(var(--s0) * pow(var(--ratio), 1));
+    --s2: calc(var(--s0) * pow(var(--ratio), 2));
+    --s3: calc(var(--s0) * pow(var(--ratio), 3));
+    --s4: calc(var(--s0) * pow(var(--ratio), 4));
+
+    /* Typography */
+    --text-indent: min(2em, 5vw);
+    --font-headings: Superclarendon, 'Bookman Old Style', 'URW Bookman', 'URW Bookman L', 'Georgia Pro', Georgia, serif;
+    --font-body: ui-rounded, 'Hiragino Maru Gothic ProN', Quicksand, Comfortaa, Manjari, 'Arial Rounded MT', 'Arial Rounded MT Bold', Calibri, source-sans-pro, sans-serif;
+
+    /* Colours */
+    --border-color: light-dark(#666, #999);
+    --text-color: light-dark(#111, #eee);
+    --link-color: light-dark(#bc4f10, #f1925b);
+    --link-visited-color: light-dark(#c67d53, #ec6b20);
+
+    --gradient-start: #27361f;
+    --gradient-end: #192318;
+    --box-background: light-dark(#fffd, #000c);
+    --upvoted-colour: light-dark(#f73722, #fa8072);
+
+    /* Settings */
+    color-scheme: light dark;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+    &::before,
+    &::after {
+        box-sizing: inherit;
+    }
+}
+
+hr {
+    box-sizing: content-box;
+    height: 0;
+    margin-block-end: var(--s1);
+    overflow: visible;
+}
+
+a {
+    background-color: transparent;
+    text-decoration: none;
+    color: var(--link-color);
+
+    &:focus,
+    &:hover {
+        text-decoration: underline;
+    }
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ul,
+blockquote {
+    margin-block-end: var(--s1);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-headings);
+    line-height: 1.1;
+}
+
+html {
+    -webkit-text-size-adjust: 100%;
+    min-height: 100%;
+}
+
+body {
+    /* Centre */
+    box-sizing: content-box;
+    margin-inline: auto;
+    max-inline-size: 70ch;
+    padding: var(--s1);
+
+    /* Stack */
+    display: flex;
+    flex-direction: column;
+    gap: var(--s1);
+
+    /* Typography */
+    font-family: var(--font-body);
+    line-height: var(--ratio);
+    color: var(--text-color);
+
+    /* Background */
+    background-color: var(--gradient-start);
+    background-image: linear-gradient(
+        to bottom,
+        var(--gradient-start) 0%,
+        var(--gradient-end) 100%
+    );
+}
+
+.castinella {
+    --gradient-start: #163c52;
+    --gradient-end: #2f1107;
+    --box-background: light-dark(#fffd, #000c);
+
+    /* Night Sky - credit: https://codepen.io/conspirator/pen/rNagyM */
+    background-color: var(--gradient-start);
+    background-image: linear-gradient(
+        to bottom,
+        var(--gradient-start) 0%,
+        #4f4f47 30%,
+        #c5752d 60%,
+        #b7490f 80%,
+        var(--gradient-end) 100%
+    );
+}
+
+.ostoya {
+    --gradient-start: #0a005e;
+    --gradient-end: #020014;
+    --link-color: light-dark(#3273dc, #8cc2dd);
+    --link-visited-color: #8b6fcb;
+
+    /* Night Sky */
+    background-color: var(--gradient-end);
+    background-image:
+        linear-gradient(
+            180deg,
+            var(--gradient-start) 0%,
+            color-mix(in oklab, var(--gradient-start) 50%, var(--gradient-end) 50%) 50%,
+            rgb(from var(--gradient-end) r g b / 0) 100%
+        ),
+        radial-gradient(white, rgb(255 255 255 / 0.02) 2px, transparent 4px),
+        radial-gradient(white, rgb(255 255 255 / 0.015) 1px, transparent 3px),
+        radial-gradient(white, rgb(255 255 255 / 0.01) 2px, transparent 4px),
+        radial-gradient(rgb(255 255 255 / 0.04), rgb(255 255 255 / 0.02) 2px, transparent 3px);
+    background-size:
+        auto,
+        60vw 60vh,
+        50vw 50vh,
+        40vw 40vh,
+        30vw 30vh;
+    background-position:
+        0 0,
+        0 0,
+        1vw 2vh,
+        30vw 40vh,
+        20vw 30vh;
+}
+
+blockquote {
+    margin-inline: var(--text-indent);
+    padding-inline-start: var(--text-indent);
+    border-inline-start: var(--s-4) solid var(--border-color);
+    font-style: italic;
+}
+
+header,
+main,
+footer {
+    /* Typography */
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+
+    /* Box */
+    background-color: var(--box-background);
+    border: var(--s-3) solid var(--border-color);
+    border-radius: var(--s-2);
+    padding: var(--s1);
+
+    > :first-child {
+        margin-block-start: 0;
+    }
+
+    > :last-child {
+        margin-block-end: 0;
+    }
+}
+
+footer {
+    text-align: center;
+}
+
+main ul {
+    padding-inline-start: var(--s2);
+}
+
+nav > ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--s-1);
+    justify-content: flex-start;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+
+    > li::marker {
+        font-size: 0;
+    }
+}
+
+/* Blog post page */
+
+@keyframes post-duration {
+    0% {
+        width: 0;
+    }
+
+    100% {
+        width: 100%;
+    }
+}
+
+.post > main {
+    scroll-timeline: --post-duration;
+
+    &::before {
+        content: "";
+        position: fixed;
+        inset-inline-start: 0;
+        inset-block-start: 0;
+        width: 0;
+        height: var(--s-3);
+        background-color: var(--border-color);
+        box-shadow: 0 0 var(--s-2) var(--box-background);
+        animation: post-duration;
+        animation-timeline: scroll(nearest block);
+    }
+
+    > p:not(:has(time)) {
+        text-indent: var(--text-indent);
+    }
+
+    i:has(time)::before {
+        content: "First posted:";
+    }
+}
+
+/* Blog post list */
+.blog-posts {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s1);
+    padding: 0;
+
+    ::marker {
+        font-size: 0;
+    }
+
+    span {
+        display: block;
+        font-size: 0.75em;
+    }
+
+    a:visited {
+        color: var(--link-visited-color);
+    }
+
+    > [data-tags]::after {
+        content: attr(data-tags);
+        font-size: 0.75em;
+        display: block;
+        font-style: italic;
+    }
+}
+
+/* Upload button */
+.upvote-button {
+    padding: 0;
+    margin: 0;
+    border: 0;
+    background-color: inherit;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    &.upvoted {
+        color: var(--upvoted-colour);
+    }
+}
+
+.upvote-count {
+    margin-block-start: -0.25em;
+}
+
+/* Tables */
+table {
+    margin-block-end: var(--s1);
+    border-collapse: collapse;
+    width: 100%;
+}
+
+tbody > tr:nth-child(odd) {
+    background-color: light-dark(#0002, #fff1);
+}
+
+th,
+td {
+    padding: 0.1em 0.25em;
+}
