@@ -6,7 +6,7 @@ I don’t respond immediately. I’m looking around to work out where I am. All 
 
 The man in the other cell continues. “I’m Vid. Vid Kovač. What’s your name?”
 
-He’s short. A halfling or a gnome maybe? He’s wearing clothing. Are there clothes in here for me? I look around my cell: the middle cell of three, tall bars to either side and in front. The front has a door with a slit in it. Nothing in the cell except me and the bucket. No-one in the room except me and him – he’s also in the middle of three cells opposite mine.
+He’s short, probably a halfling. He’s wearing clothing. Are there clothes in here for me? I look around my cell: the middle cell of three, tall bars to either side and in front. The front has a door with a slit in it. Nothing in the cell except me and the bucket. No-one in the room except me and him – he’s in the cell closest to the door.
 
 Vid keeps going, still in that same friendly tone. “You’re the first prison mate that I’ve had. First person I’ve seen who doesn’t work for the Company.”
 
@@ -20,7 +20,7 @@ That suggests that we’re not in Usta any more. I look at the door’s lock. It
 
 Sleeping? “How long have you been here?”
 
-Vid thinks for a bit. That’s a bad sign, that means he’s forgotten. “Er … a few bells cycles. Maybe as long as a week?”
+Vid thinks for a bit. That’s a bad sign, that means he’s forgotten. “Er … a few days. Maybe as long as a week?”
 
 Our first warning that someone’s coming is a lantern light shining through the room’s door. There’s a barred window at the top. I guess it’s so that they can check in on us? I hear the door unlocking. Good to know: escaping means unlocking that door as well. When the door opens, two men walk in; one considerably fatter than the other. They walk up to our cells and the fat man speaks.
 
@@ -40,15 +40,19 @@ Each time I try to look up to see more than just the ground, my arm gets twisted
 
 A man on the other side of the lantern starts speaking, in the same accent that the dwarf had in the warehouse. That can’t be a coincidence. “Well, I’m not disappointed to see that the girl who ran from our warehouse with a wounded leg still has some fight in her. You heal quickly, though it looks like your eye hasn’t.” I guess my eye looks like it’s wounded, I keep forgetting that it’s a different colour.
 
-I hear the door close behind me. I don’t know if the fat man is in here, but the other guard and the person speaking to me definitely are. That second guard is strong, probably strong enough to overpower me by himself. But he’s not by himself, there’s at least one other man in here. And I’m naked.
+I hear the door close behind me. I don’t know if the fat man is in here, but the other guard and the person speaking to me definitely are. That second guard is strong, probably strong enough to overpower me by himself. But he’s not by himself, there’s at least one other man in here. And I’m naked. Playing along is the only option I've got right now.
 
 My questioner continues talking. “There are two ways that we can proceed.” Ah yes, the fruit-and-branch technique: hit them with the branch, let them crave the fruit. “My men can beat you mercilessly until you tell me everything that I need to know, or …” He puts some folded cloth on the table and slides it towards me, into the light. He’s wearing gloves. The cloth looks like a potato sack, rough spun and itchy, but at least I’d be covered. As I reach towards it, he pulls it back into the darkness.
 
 “Not yet. You want something, I want something. You stole something very precious from us, you killed some of us. I want to know where you took our sword, how you knew it was there, and how you got past our guards. But we have time for all of that. Let’s start with a simple question: what is your name?”
 
-I’m trying to remember what I was doing when I was caught. I was walking through town, I was jumped, a strange smelling cloth was put over my nose and mouth. They knew to get me, but maybe they don’t know who I am? I wonder if any name would work? It should help keep them from Ljubica. I try mum’s name. “Vanja.” I think quickly and remember the family name of one of the boys I stayed with a few years ago. “My name is Vanja Šimić.”
+I’m trying to remember what I was doing when I was caught. I was walking through town, I was jumped, a strange smelling cloth was put over my nose and mouth. They knew to get me, but maybe they don’t know who I am? I wonder if any name would work? It should help keep them from Ljubica. As I go to answer, I hear a tired but fatherly voice in my head.
 
-He responds and sounds like he’s trying to be friendly. “Well, Vanja, I am Gian. I am interested in all the other questions that I had, but for now, this might be a good place to stop. Save one further question.” He slides the cloth back towards me but keeps his hand on it. “Are you going to go back to your cell like a good girl or will we need to get rough?”
+“Lucija Srećković.”
+
+I don't know why Morael would want me to know a false name, but I give it to them.
+
+He responds and sounds like he’s trying to be friendly. “Well, Lucija, I am Gian. I am interested in all the other questions that I had, but for now, this might be a good place to stop. Save one further question.” He slides the cloth back towards me but keeps his hand on it. “Are you going to go back to your cell like a good girl or will we need to get rough?”
 
 I’m a grown woman, you can clearly see that, so stop calling me girl. I look at him a little resentfully and he starts dragging the cloth back. “I’ll go.” He takes his hand off the cloth and doesn’t stop me as I go to take them. The guard behind me pulls my chair back. I get the hint, I stand up. The cloth is a potato-sack dress, I hold it up to cover my body as I’m lead away.
 
