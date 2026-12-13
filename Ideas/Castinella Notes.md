@@ -19,7 +19,29 @@ Therpena = Greece
 
 The Arcanist Inquisition are radical followers of Empyreus and believe that all magic is dangerous. They are a stand-in for the Spanish Inquisition.  
 The Inquisition is very popular within the population. It’s said that the Arcanist Inquisition doesn’t need a standing army because they can simply turn up to any town and rally the locals.
+### The Book of Victories
 
+A tome similar to the Bible for the arch-seraph Empyreus. There are 2 translations:
+- The most common translation is known as the Unification Translation or the Valieda Translation.
+  It makes magic seem far more dangerous and evil.
+  All references to “goodies” using magic or magic items are replaced with blessings from Empyreus (or other arch seraphs)
+- A popular translation in Faro before Unification was the Farolithia Translation.
+  This is the version that Tiago grew up with.
+
+Example verses
+
+> Abaddon the tyrannical sorcerer ruled the land. He commanded the people to pay high taxes and work with barely any rest. He even dictated how many children they should have and what their roles should be.
+> The hero Eitan slew him with a single swipe of his empowered sword, freeing the people.
+> – Farolithia Translation
+
+> Abaddon the tyrant rule the land. He used his magic to make the people work unceasingly, and breed selectively. He also charged high taxes.
+> The hero Eitan liberated the people by slaying Abaddon with a single swipe of his sword blessed by Empyreus.
+> – Valieda Translation
+### Inter-arcanist Tensions
+
+Sorcerers probably hate wizards. A sorcerer is born with magic and has to hide a part of themselves in order to stay alive. A wizard, on the other hand, actively chose to learn magic and now has to hide as well.
+
+Sorcerers probably look at wizards as people who want to be persecuted.
 ## Characters
 
 ### Tiago Andreadis
